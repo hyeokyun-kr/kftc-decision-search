@@ -1,0 +1,101 @@
+[
+ {
+  "no": 1,
+  "query": "독립경영",
+  "exact": 83,
+  "fast": 44,
+  "fast_missed": 39,
+  "recall_fast": 0.53,
+  "exact_seconds": 7.7
+ },
+ {
+  "no": 1,
+  "query": "친족독립경영",
+  "exact": 62,
+  "fast": 58,
+  "fast_missed": 4,
+  "recall_fast": 0.935,
+  "exact_seconds": 7.8
+ },
+ {
+  "no": 2,
+  "query": "관련매출액 계약금액",
+  "exact": 812,
+  "fast": 773,
+  "fast_missed": 39,
+  "recall_fast": 0.952,
+  "exact_seconds": 7.9
+ },
+ {
+  "no": 3,
+  "query": "정상가격 부당지원",
+  "exact": 141,
+  "fast": 132,
+  "fast_missed": 9,
+  "recall_fast": 0.936,
+  "exact_seconds": 7.9
+ },
+ {
+  "no": 4,
+  "query": "기술자료 유용",
+  "exact": 73,
+  "fast": 70,
+  "fast_missed": 3,
+  "recall_fast": 0.959,
+  "exact_seconds": 7.8
+ },
+ {
+  "no": 5,
+  "query": "정보교환",
+  "exact": 276,
+  "fast": 212,
+  "fast_missed": 64,
+  "recall_fast": 0.768,
+  "exact_seconds": 7.8
+ },
+ {
+  "no": 6,
+  "query": "끼워팔기",
+  "exact": 66,
+  "fast": 64,
+  "fast_missed": 2,
+  "recall_fast": 0.97,
+  "exact_seconds": 7.6
+ },
+ {
+  "no": 7,
+  "query": "감면 취소",
+  "exact": 144,
+  "fast": 123,
+  "fast_missed": 21,
+  "recall_fast": 0.854,
+  "exact_seconds": 7.7
+ },
+ {
+  "no": 8,
+  "query": "조사 협력 감경",
+  "exact": 1746,
+  "fast": 1600,
+  "fast_missed": 146,
+  "recall_fast": 0.916,
+  "exact_seconds": 8.0
+ },
+ {
+  "no": 9,
+  "query": "자산매각",
+  "exact": 49,
+  "fast": 35,
+  "fast_missed": 14,
+  "recall_fast": 0.714,
+  "exact_seconds": 7.8
+ },
+ {
+  "no": 10,
+  "query": "지정자료 허위",
+  "exact": 86,
+  "fast": 84,
+  "fast_missed": 2,
+  "recall_fast": 0.977,
+  "exact_seconds": 7.9
+ }
+]

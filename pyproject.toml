@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kftc-decision-search"
+version = "0.1.0"
+description = "Collect, index and search every published Korea Fair Trade Commission decision locally, with an MCP server for AI assistants"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["fastmcp>=2.9.0"]
+test = ["pytest>=7", "fastmcp>=2.9.0"]
+
+[project.scripts]
+kftc = "kftc.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/hyeokyun-kr/kftc-decision-search"
+
+[tool.setuptools]
+packages = ["kftc"]
+
+[tool.setuptools.package-data]
+kftc = ["swift/*.swift"]
